@@ -1,0 +1,15 @@
+
+### Rešerš podobných pluginov:
+[Google Drive Plugin - Rešerš](https://drive.google.com/open?id=1B9qff3HlWl6YOHzYtXOR3jua4lAVn88e)
+- popis funkcionality a porovnanie
+
+## Dokumentácie:
+### Google Drive REST API:
+[Drive REST API](https://developers.google.com/drive/api/v3/about-sdk)
+
+### Wordpress Plugin Handbook:
+[Plugin Development](https://developer.wordpress.org/plugins/intro/)
+
+## Vývoj:
+### Composer:
+[Composer](https://getcomposer.org/)
