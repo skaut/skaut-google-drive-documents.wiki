@@ -13,3 +13,6 @@
 ## Vývoj:
 ### Composer:
 [Composer](https://getcomposer.org/)
+
+### Wordpress Plugin Boilerplate
+[WP Plugin Boilerplate](https://github.com/DevinVinson/WordPress-Plugin-Boilerplate)
