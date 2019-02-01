@@ -11,6 +11,9 @@
 [Plugin Development](https://developer.wordpress.org/plugins/intro/)
 
 ## Vývoj:
+### Požiadavky na plugin:
+[Funkčné a nefunkčné požiadavky](https://docs.google.com/document/d/1VoNYJXIecllPiDPPMItRtXh4VoxrXU5OtOU26x8iFJA/edit)
+
 ### Composer:
 [Composer](https://getcomposer.org/)
 
