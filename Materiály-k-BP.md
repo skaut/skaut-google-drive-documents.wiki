@@ -23,7 +23,7 @@
 
 ### Composer: [Composer](https://getcomposer.org/)
 
-### Wordpress Plugin Boilerplate: [WP Plugin Boilerplate](https://github.com/DevinVinson/WordPress-Plugin-Boilerplate)
+### NPM: [NPM](https://www.npmjs.com/)
 
 ## Plán vývoja:
 - [X] Základná kostra pluginu
