@@ -28,5 +28,10 @@
 ## Plán vývoja:
 - [X] Základná kostra pluginu
 - [X] Základné nastavenia pluginu
-- [ ] Pripojenie na Google API pomocou OAuth2
-- [ ] Rootpath selection
+- [X] Pripojenie na Google API pomocou OAuth2
+- [X] Rootpath selection
+- [ ] Option to display text file
+- [ ] Options to display other types of files
+- [ ] Option to display dir content
+- [ ] Option to edit text file in admin section
+- [ ] Option to edit other types of files 
