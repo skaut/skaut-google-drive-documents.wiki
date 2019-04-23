@@ -30,8 +30,8 @@
 - [X] Základné nastavenia pluginu
 - [X] Pripojenie na Google API pomocou OAuth2
 - [X] Rootpath selection
-- [ ] Možnosť zobraziť textový dokument
-- [ ] Možnosť zobraziť ostatné typy dokumentov
+- [X] Možnosť zobraziť textový dokument
+- [X] Možnosť zobraziť ostatné typy dokumentov
 - [ ] Možnosť zobraziť obsah adresára
-- [ ] Možnosť upraviť textový dokument v admin sekcii
+- [ ] Možnosť upraviť textový dokument
 - [ ] Možnosť upraviť ostatné typy dokumentov
