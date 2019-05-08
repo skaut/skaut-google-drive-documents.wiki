@@ -35,3 +35,5 @@
 - [ ] Možnosť zobraziť obsah adresára
 - [ ] Možnosť upraviť textový dokument
 - [ ] Možnosť upraviť ostatné typy dokumentov
+- [ ] Minimalizovať API requesty
+- [ ] Nastavnia blocku
