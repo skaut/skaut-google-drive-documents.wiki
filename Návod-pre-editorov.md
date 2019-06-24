@@ -6,5 +6,7 @@
 ![Editor 3](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-02.png)
 4. Ak chceme zobraziť obsah zložky, jednoducho nevyberieme žiaden súbor, poznáme tak že žiaden súbor nemá zelené pozadie a teda sa zobrazuje obsah zložky ( **!! POZOR !! kvôli limitácii Google API momentálne nieje možné zobraziť obsah zložiek v Týmových diskoch (Shared Drives)** )
 ![Editor 4](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-03.png)
-5. Východzie nastavenia blocku vieme upraviť v pravom paneli, kde najskôr povolíme úpravu a následne nastavíme hodnotu ( Hodnoty veľkosti zobrazenia sa zadávajú v **pixeloch (px)** )
+4.1. V prípade ak povolíme možnosť _List folder as:_ bude sa zobrazovať obsah zložky aj v prípade zvolenia súboru
 ![Editor 5](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-04.png)
+5. Východzie nastavenia blocku vieme upraviť v pravom paneli, kde najskôr povolíme úpravu a následne nastavíme hodnotu ( Hodnoty veľkosti zobrazenia sa zadávajú v **pixeloch (px)** )
+![Editor 6](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-05.png)
