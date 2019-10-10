@@ -1,4 +1,5 @@
 1. Po nastavení pluginu v nastaveniach (viď. [Návod na nastavenie](https://github.com/skaut/skaut-google-drive-documents/wiki/N%C3%A1vod-na-nastavenie)) sa v editore zobrazí možnosť pridať **Google Drive Documents - Block**
+
 ![Editor 1](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-00.png)
 2. Po pridaní blocku do editoru sa zobrazí list súborov ktoré sú k dispozícii (Východzia zložka sa nastavuje v nastaveniach pluginu, editor sa smie pohybovať len v tejto zložke a podzložkách)
 ![Editor 2](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-01.png)
