@@ -12,5 +12,7 @@
 ![Editor 6](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-05.png)
 6. Nastavíme práva pre zobrazenie súboru kliknutím na tlačítko _Set permissions_ v pravom paneli
 ![Editor 7](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-06.png)
+
 Ak nastavenie práv prebehlo úspešne, tlačítko zmení farbu na zelenú a ohlási úspech (Success)
+
 ![Editor 8](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-07.png)
