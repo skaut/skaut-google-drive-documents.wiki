@@ -22,7 +22,7 @@
 
 ![Editor 6](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-05.png)
 
-6. Nastavíme práva pre zobrazenie súboru kliknutím na tlačítko _Set permissions_ v pravom paneli
+6. Nastavíme práva pre zobrazenie súboru / zobrazenie obsahu zložky kliknutím na tlačítko _Set permissions_ v pravom paneli
 
 ![Editor 7](https://github.com/skaut/skaut-google-drive-documents/raw/master/images/editor-06.png)
 
